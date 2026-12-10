@@ -4,6 +4,8 @@ import { CartSidebar } from '../Elements/Cart/CartSidebar.js';
 import { PageProductDetailPage } from '../PageObjects/PageProductDetailPage.js';
 
 test('End-To-End Purchase Flow', async ({ page }) => {
+  test.setTimeout(90_000);
+
   // Step 1: Go to the All Products page
   await page.goto('https://www.testing101.net/category/all-products');
   // Step 2: Accept cookies consent dialog
