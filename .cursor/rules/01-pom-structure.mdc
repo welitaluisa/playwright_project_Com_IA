@@ -1,0 +1,25 @@
+---
+description: POM class structure — export class, locators as fields, one method per user action
+globs: PageObjects/**/*.js,Elements/**/*.js,tests/**/*.spec.js
+alwaysApply: false
+---
+
+## POM / Elements
+
+- `export class` with `constructor(page)`; locators as class fields (`this.<name> = page.locator(...)`), not inside methods.
+- One method per user action (click, fill, verify), not per every assertion line in a spec.
+
+## Examples
+
+**POM — Good**
+
+```js
+this.emailInput = this.page.locator("//div[@data-hook='form-field-email']//input");
+async fillCustomerDetails(d) { await this.emailInput.fill(d.email); }
+```
+
+**POM — Bad**
+
+```js
+async fillEmail(page) { await page.locator("//input").fill('test@example.com'); }
+```

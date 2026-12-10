@@ -1,0 +1,9 @@
+---
+description: Use when planning, generating, healing tests, or exploring pages via Playwright MCP tools
+alwaysApply: false
+---
+
+## MCP (when used)
+
+- Test planning / generation / healing: `playwright-test` (`run-test-mcp-server`), seed `tests/seed.spec.ts` when setup is required.
+- Quick browser exploration without test runner: `@playwright/mcp` is fine; still move final locators into POM.

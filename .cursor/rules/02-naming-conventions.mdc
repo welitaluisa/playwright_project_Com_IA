@@ -1,0 +1,12 @@
+---
+description: Use when creating or renaming locators, methods, or TestData keys in Playwright POM
+alwaysApply: false
+---
+
+## Naming
+
+- Locator fields: `lowerCamelCase` + purpose suffix where it fits: `*Button`, `*Input`, `*Link`, `*Dialog`, `*Heading`, etc.
+- Collections plural (`productTiles`); single elements singular (`checkoutButton`).
+- Position-based only when needed — name it explicitly (`firstProductDetailsLink`).
+- Methods: verb prefixes such as `verify*`, `click*`, `open*`, `fill*`, `continue*`, `proceed*`, `add*`, `accept*`, `login*`, `placeOrder`.
+- Test data: `TestData.<group>.<field>` in `Common/TestData.js`.

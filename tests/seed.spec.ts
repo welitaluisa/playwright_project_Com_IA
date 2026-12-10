@@ -1,0 +1,41 @@
+import { test } from '@playwright/test';
+import { allProductsUrl } from '../Common/URLs.js';
+import { ConsentDialog } from '../Elements/Dialogs/ConsentDialog.js';
+import { PageProductLandingPage } from '../PageObjects/PageProductLandingPage.js';
+import { PageProductDetailPage } from '../PageObjects/PageProductDetailPage.js';
+import { CartSidebar } from '../Elements/Cart/CartSidebar.js';
+import { PageCartPage } from '../PageObjects/PageCartPage.js';
+import { PageCheckout } from '../PageObjects/PageCheckout.js';
+import { PageThankYouPage } from '../PageObjects/PageThankYouPage.js';
+import { TestData } from '../Common/TestData.js';
+
+test.describe('Test group', () => {
+  test('seed', async ({ page }) => {
+    test.setTimeout(90_000);
+    await page.goto(allProductsUrl);
+    const consentDialog = new ConsentDialog(page);
+    await consentDialog.acceptConsentIfVisible();
+    const productLandingPage = new PageProductLandingPage(page);
+    await productLandingPage.verifyProductListIsLoaded();
+    await productLandingPage.openFirstProductDetails();
+    const productDetailPage = new PageProductDetailPage(page);
+    await productDetailPage.verifyPageIsLoaded();
+    await productDetailPage.addProductToCart();
+    const cartSidebar = new CartSidebar(page);
+    await cartSidebar.verifyPricesMatch();
+    await cartSidebar.openFullCart();
+    const cartPage = new PageCartPage(page);
+    await cartPage.verifyPageIsLoaded();
+    await cartPage.proceedToCheckout();
+    const checkoutPage = new PageCheckout(page);
+    await checkoutPage.verifyPageIsLoaded();
+    await checkoutPage.fillCustomerDetails(TestData.checkoutCustomerDetails);
+    await checkoutPage.fillDeliveryDetails(TestData.checkoutDeliveryDetails);
+    await checkoutPage.continueToDelivery();
+    await checkoutPage.continueToPayment();
+    await checkoutPage.placeOrder();
+    const thankYouPage = new PageThankYouPage(page);
+    await thankYouPage.verifyIsLoaded();
+    await thankYouPage.verifySuccessMessage();
+  });
+});

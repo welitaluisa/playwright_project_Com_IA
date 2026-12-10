@@ -1,0 +1,125 @@
+Section Hierarchy,Title,Preconditions,Steps,Expected Result,Priority,Type
+Landing Page > Page Load & Branding,Verify homepage loads successfully,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Wait for the page to finish loading.
+3. Verify the page displays homepage content (header and hero visible).",The landing page loads with HTTP 200 and the homepage content is displayed without error.,High,Smoke
+Landing Page > Page Load & Branding,Verify browser tab title is correct,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Observe the browser tab title.","The browser tab title reads exactly ""Testing 101 | Software Testing 101"".",High,Functional
+Landing Page > Page Load & Branding,Verify site title Software Testing 101 is visible,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Locate the site logo or title in the header area.
+3. Verify the visible label text is ""Software Testing 101"".","A visible site title or logo label reads ""Software Testing 101"".",High,Functional
+Landing Page > Hero & Promo,Verify hero section displays interview heading,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Scroll to the hero/promo section if needed.
+3. Verify the heading ""Manual Software Testing Interview"" is visible.
+4. Verify supporting descriptive text about interview preparation is present.","The hero area highlights ""Manual Software Testing Interview"" with supporting descriptive text below or beside it.",High,Functional
+Landing Page > Header,Verify header visible on initial load,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Without scrolling or clicking, observe the top of the page.
+3. Verify the header banner is fully visible.",The site header is visible immediately after page load without any user interaction.,High,Smoke
+Landing Page > Header,Verify header contains all required controls,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Inspect the header area.
+3. Verify Log In button, site title, search field, Udemy/Youtube/LinkedIn links, and nav links (Testing 101, ISTQB, Automation, Contact us) are present.","The header contains Log In button, site logo/title, search field, social links (Udemy, Youtube, LinkedIn), and primary navigation.",High,Functional
+Landing Page > Authentication,Verify log In button visible on desktop without scrolling,Browser is latest Chrome or Edge.; Browser viewport is set to 1280×720 (desktop).; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Without scrolling, locate the header.
+3. Verify the Log In button is visible within the viewport.",The Log In button is visible in the header without scrolling on a 1280px-wide viewport.,High,Functional
+Landing Page > Authentication,Verify log In button label is case-sensitive,Browser is latest Chrome or Edge.; Browser viewport is set to 1280×720 (desktop).; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Locate the Log In control in the header.
+3. Verify the accessible name or visible label is exactly ""Log In"".","The authentication control label reads exactly ""Log In"" (capital L and capital I).",Medium,Functional
+Landing Page > Authentication,Verify log In button is clickable,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Click the ""Log In"" button in the header.
+3. Verify a login experience starts (login form, modal, or redirect to login).","Clicking Log In initiates the login experience (modal, overlay, or login page opens).",High,Smoke
+Landing Page > Search,Verify search field visible with correct placeholder,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Locate the search field in the header.
+3. Verify the placeholder text reads ""Search..."".","A search input is visible in the header with placeholder text ""Search..."".",Medium,Functional
+Landing Page > Search,Verify search field accepts keyboard input,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Click or tab into the search field.
+3. Type ""regression testing"".
+4. Verify the entered text appears in the search field.",The search field accepts typed characters and displays the entered text.,Medium,Usability
+Landing Page > Search,Verify non-empty search query triggers site search,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Enter ""regression testing"" in the search field.
+3. Submit the search (Enter key or search button).
+4. Verify search is triggered (URL change, results page, or search overlay).",Submitting a non-empty search query triggers site search (results page or search overlay appears).,Medium,Functional
+Landing Page > Navigation,Verify primary navigation links are present,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Inspect the primary navigation in the header.
+3. Verify links labeled Testing 101, ISTQB, Automation, and Contact us are present.","Header navigation includes Testing 101, ISTQB, Automation, and Contact us links.",High,Functional
+Landing Page > Navigation,Verify testing 101 nav indicates current page,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Locate the ""Testing 101"" navigation item.
+3. Verify it has a current-page indicator (aria-current, active class, or equivalent).",The Testing 101 navigation item is visually or semantically marked as the current page on the homepage.,Medium,Functional
+Landing Page > Navigation,Verify iSTQB menu exposes sub-pages,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Locate the ISTQB navigation item.
+3. Expand the ISTQB menu (click ISTQB or ""More ISTQB pages"").
+4. Verify additional ISTQB sub-page links are displayed.","Expanding the ISTQB navigation reveals additional sub-page links (e.g. via ""More ISTQB pages"" control).",Medium,Functional
+Landing Page > Navigation,Verify automation menu exposes sub-pages,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Locate the Automation navigation item.
+3. Expand the Automation menu (click Automation or ""More Automation pages"").
+4. Verify additional Automation sub-page links are displayed.","Expanding the Automation navigation reveals additional sub-page links (e.g. via ""More Automation pages"" control).",Medium,Functional
+Landing Page > Social Links,Verify udemy social link opens external destination,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Locate the Udemy link in the header.
+3. Click the Udemy link.
+4. Verify a new tab/window opens to a Udemy URL.",The Udemy header link opens the correct external Udemy destination in a new browser tab or window.,Medium,Functional
+Landing Page > Social Links,Verify youtube social link opens external destination,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Locate the Youtube link in the header.
+3. Click the Youtube link.
+4. Verify a new tab/window opens to a YouTube URL.",The Youtube header link opens the correct external YouTube destination in a new browser tab or window.,Medium,Functional
+Landing Page > Social Links,Verify linkedIn social link opens external destination,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Locate the LinkedIn link in the header.
+3. Click the LinkedIn link.
+4. Verify a new tab/window opens to a LinkedIn URL.",The LinkedIn header link opens the correct external LinkedIn destination in a new browser tab or window.,Medium,Functional
+Landing Page > Hero & Promo,Verify promo displays Q&A for QA subheading,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Locate the Udemy course promo section.
+3. Verify the subheading ""Q&A for QA"" is visible.","The Udemy promo block displays the subheading ""Q&A for QA"" beneath the main interview heading.",Medium,Functional
+Landing Page > Hero & Promo,Verify promo copy mentions interview preparation,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Read the Udemy promo block text.
+3. Verify copy mentions interview preparation for beginners and experienced testers.",Promo copy references interview preparation for beginners and/or experienced software testers.,Medium,Functional
+Landing Page > Hero & Promo,Verify coupon code is visible in promo block,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Locate the Udemy promo block.
+3. Verify the coupon code ""3A93C8A57B02BDA8B406"" is visible.","The coupon code ""3A93C8A57B02BDA8B406"" is visibly displayed in the promo area.",Low,Functional
+Landing Page > Hero & Promo,Verify go to Udemy CTA navigates to course page,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Locate the ""Go to Udemy!"" call-to-action link.
+3. Click ""Go to Udemy!"".
+4. Verify navigation to a Udemy course page occurs.","Clicking ""Go to Udemy!"" navigates to the Udemy course page for Manual Software Testing Interview.",High,Smoke
+Landing Page > Hero & Promo,Verify udemy emblem visible in promo area,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Locate the hero/promo section.
+3. Verify a Udemy emblem or Udemy-branded link is visible.",A Udemy emblem or branded link is visible in the hero/promo area.,Low,Functional
+Landing Page > Interview Q&A Index,Verify interview Q&A lists questions 1 through 25,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Scroll to the Manual Software Testing Interview Q&A index.
+3. Verify links for questions 1 through 25 are present.
+4. Verify the first item is ""1. What is Software Testing?"" and the last is ""25. What is Decision Table testing?"".","The interview section lists numbered questions 1–25, starting with ""1. What is Software Testing?"" and ending with ""25. What is Decision Table testing?"".",High,Functional
+Landing Page > Interview Q&A Index,Verify first interview question link is clickable,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Click the link ""1. What is Software Testing?"".
+3. Verify the browser navigates away from the homepage anchor to an article page.","Clicking ""1. What is Software Testing?"" navigates to the corresponding article page.",Medium,Functional
+Landing Page > Interview Q&A Index,Verify last interview question link is clickable,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Click the link ""25. What is Decision Table testing?"".
+3. Verify the browser navigates away from the homepage anchor to an article page.","Clicking ""25. What is Decision Table testing?"" navigates to the corresponding article page.",Medium,Functional
+Landing Page > Content Index,Verify all topic category headings are present,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Scroll through the content index on the homepage.
+3. Verify all seven category headings are present in order.","The page displays top-level headings: Software Testing, Mobile Testing, Web Testing, API Testing, Testing Tools, Test Practice, and Bonus Top 10.",High,Functional
+Landing Page > Content Index,Verify mobile Testing category contains linked sub-article,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Scroll to the Mobile Testing section.
+3. Verify at least one linked sub-article is present and clickable.","The Mobile Testing section contains at least one clickable sub-article link (e.g. ""1. What is mobile testing, and why is it important?"").",Medium,Functional
+Landing Page > Content Index,Verify test Practice includes Registration and Contact Us links,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Scroll to the Test Practice section.
+3. Verify links ""1. Test Registration Form"" and ""2. Test Contact Us Form"" are present.","The Test Practice section includes links to ""1. Test Registration Form"" and ""2. Test Contact Us Form"".",Medium,Functional
+Landing Page > Content Index,Verify bonus Top 10 includes items 1 through 15,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Scroll to the Bonus Top 10 section.
+3. Verify numbered items 1 through 15 are listed as links or headings.",The Bonus Top 10 section lists at least items 1–15 (e.g. Top 10 software testing tools through Top 10 SDLC).,Medium,Functional
+Landing Page > Content Index,Verify in-page article link navigates to target page,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Click any article link in the content index (e.g. under Web Testing).
+3. Verify the browser URL changes from the homepage root to an article path.",Clicking any in-page article link changes the URL away from the homepage root.,Medium,Functional
+Landing Page > Footer,Verify footer copyright text is correct,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Scroll to the bottom of the page.
+3. Verify the footer text reads ""© 2023 by Mark Shrike"".","The footer displays exactly ""© 2023 by Mark Shrike"".",Low,Functional
+Landing Page > Footer,Verify footer is reachable by scrolling,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Scroll to the very bottom of the page.
+3. Verify the footer region with copyright information is visible.",The footer region becomes visible when the user scrolls to the bottom of the landing page.,Low,Functional
+Landing Page > Non-Functional,Verify no JavaScript errors on first load,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Open browser developer tools and switch to the Console tab.
+2. Navigate to https://www.testing101.net/
+3. Wait for the page to finish loading.
+4. Verify no error-level messages appear in the console.",The browser developer console shows no JavaScript errors on initial page load.,High,Usability
+Landing Page > Non-Functional,Verify header controls are keyboard focusable,Browser is latest Chrome or Edge.; User is not authenticated.; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Press Tab repeatedly to move focus through header controls.
+3. Verify Log In, search field, and at least one nav link receive visible focus.","Log In button, search field, and primary navigation links can receive keyboard focus via Tab navigation.",Medium,Usability
+Landing Page > Non-Functional,Verify header accessible at tablet viewport,Browser is latest Chrome or Edge.; Browser viewport is set to 768×1024 (tablet).; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Verify header controls are reachable (directly visible or via mobile menu).
+3. Verify Log In and primary navigation are accessible.","At 768×1024 viewport, header elements (Log In, search, navigation) remain accessible.",Medium,Usability
+Landing Page > Non-Functional,Verify header accessible at mobile viewport,Browser is latest Chrome or Edge.; Browser viewport is set to 375×812 (mobile).; The environment is stable and https://www.testing101.net/ is accessible.,"1. Navigate to https://www.testing101.net/
+2. Verify header controls are reachable (directly visible or via mobile menu).
+3. Verify Log In and primary navigation are accessible.","At 375×812 viewport, header elements (Log In, search, navigation) remain accessible.",Medium,Usability

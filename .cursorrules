@@ -1,0 +1,9 @@
+# Playwright / POM rules moved to `.cursor/rules/`
+
+See numbered rule files:
+
+- `00-playwright-core.mdc` — repo layout, thin specs, examples (always apply)
+- `01-pom-structure.mdc` — PageObjects / Elements class structure
+- `02-naming-conventions.mdc` — locators, methods, TestData naming
+- `03-locators-strategy.mdc` — selector priority and uniqueness validation
+- `04-mcp-usage.mdc` — Playwright MCP workflows

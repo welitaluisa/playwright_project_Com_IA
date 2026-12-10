@@ -1,0 +1,11 @@
+---
+description: Use when adding, changing, or validating locators — selector priority, uniqueness, MCP exploration workflow
+alwaysApply: false
+---
+
+## Locators
+
+- Prefer stable selectors: `data-hook`, then `getByRole` / `getByLabel`, then scoped XPath/CSS.
+- Before committing new locators: confirm exactly one match on the target page (Playwright MCP `playwright-test` or CLI).
+- Do not add uniqueness-only `expect` blocks to committed specs solely to validate locators.
+- When exploring a page via MCP in the same task: snapshot → propose locator(s) → verify uniqueness → then edit `Elements/` / `PageObjects/`.

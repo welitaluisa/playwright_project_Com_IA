@@ -1,0 +1,46 @@
+---
+description: Playwright repo layout, thin specs, reuse POM/Common data — apply when editing tests, PageObjects, Elements, or Common
+globs: tests/**/*.js,PageObjects/**/*.js,Elements/**/*.js,Common/**/*.js,test-plans/**/*.md
+alwaysApply: false
+---
+
+## Structure
+
+- Automation: `tests/` (thin specs), `PageObjects/`, `Elements/`, shared data in `Common/URLs.js` and `Common/TestData.js`.
+- Reuse existing POM/Element methods and `Common/*` entries before adding new ones.
+- Optional test plans: `test-plans/*.md`. Playwright agents: `.github/chatmodes/`.
+
+## Specs
+
+- `tests/**/*.spec.js` — orchestration only: goto, construct page objects, call methods, assert outcomes.
+- No long locator chains or UI details in specs; no inlined URLs or test values.
+
+## Examples
+
+**Spec — Good**
+
+```js
+await page.goto(baseUrl);
+const homePage = new PageHomePage(page);
+await consentDialog.acceptConsent();
+await homePage.clickHeaderLoginButton();
+```
+
+**Spec — Bad**
+
+```js
+await page.goto('https://testing101.net');
+await page.getByRole('button', { name: 'Log In' }).click();
+```
+
+**Test data — Good**
+
+```js
+await checkoutPage.fillCustomerDetails(TestData.checkoutCustomerDetails);
+```
+
+**Test data — Bad**
+
+```js
+await emailInput.fill('e2e.tester@example.com');
+```
